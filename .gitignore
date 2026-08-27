@@ -1,0 +1,11 @@
+__pycache__/
+.DS_Store
+*.pyc
+bills.db
+build/
+dist/
+*.spec
+.venv-build/
+.pyinstaller-cache/
+ASBS.app/
+ASBS-macOS-arm64.zip
